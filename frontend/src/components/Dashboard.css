@@ -1,0 +1,107 @@
+/* Dark theme professional dashboard styling */
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #121212;
+  color: #e0e0e0;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  filter: brightness(0.7);
+}
+
+.card {
+  background: #1e1e1e;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  border: 1px solid #333;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(255, 255, 255, 0.15);
+}
+
+.card-header {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: #f1c40f;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  padding: 1rem 1.5rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.card-body {
+  padding: 1.5rem;
+  font-size: 1rem;
+  color: #e0e0e0;
+}
+
+h4, h6 {
+  font-weight: 700;
+  color: #f1c40f;
+}
+
+.btn-outline-success {
+  color: #27ae60;
+  border-color: #27ae60;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-outline-success:hover {
+  background-color: #27ae60;
+  color: white;
+}
+
+.form-control {
+  border: 1px solid #555;
+  border-radius: 10px;
+  padding: 0.75rem;
+  font-size: 1rem;
+  background: #2c3e50;
+  color: #ecf0f1;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+  border-color: #f1c40f;
+  box-shadow: 0 0 10px #f1c40f;
+  outline: none;
+  background: #34495e;
+  color: #fff;
+}
+
+.text-muted {
+  color: #7f8c8d !important;
+}
+
+.text-primary {
+  color: #3498db !important;
+}
+
+.text-success {
+  color: #27ae60 !important;
+}
+
+.border {
+  border-color: #555 !important;
+  background-color: rgba(44, 62, 80, 0.8) !important;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.bg-light {
+  background-color: rgba(52, 73, 94, 0.8) !important;
+  border-radius: 10px;
+}
+
+input::placeholder {
+  color: #bdc3c7;
+  opacity: 0.7;
+}

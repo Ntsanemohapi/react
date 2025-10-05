@@ -1,0 +1,4 @@
+- [x] Redesign Login.css with school background and new modern style
+- [x] Create Dashboard.css with school background for dashboards
+- [x] Import Dashboard.css in dashboard components
+- [x] Test the changes
